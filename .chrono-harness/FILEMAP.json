@@ -41,7 +41,7 @@
 ,{"path": "LICENSE", "owner": "note-maintainers", "surface": "documentation", "cost": "unmeasured", "edges": [], "verification": {"role": "data", "roots": []}}
 ,{"path": "README.md", "owner": "note-maintainers", "surface": "documentation", "cost": "unmeasured", "edges": [], "verification": {"role": "data", "roots": []}}
 ,{"path": "note/note.pdf", "owner": "note-maintainers", "surface": "documentation", "cost": "unmeasured", "edges": [], "verification": {"role": "data", "roots": []}}
-,{"path": "note/note.tex", "owner": "note-maintainers", "surface": "product", "cost": "unmeasured", "edges": [], "verification": {"role": "program", "roots": []}}
+,{"path": "note/note.tex", "owner": "note-maintainers", "surface": "documentation", "cost": "unmeasured", "edges": [], "verification": {"role": "data", "roots": []}}
 ],
   "project_edges": [],
   "execution_plans": {

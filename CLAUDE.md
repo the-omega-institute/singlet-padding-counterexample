@@ -198,4 +198,4 @@ Issue 正文说清问题或期望结果，PR 正文说清改动及其影响。�
 
 短文维护者用 pdfLaTeX 从 `note/note.tex` 生成 `note/note.pdf`。本地验收时可在临时目录对源码副本运行两次 `pdflatex -halt-on-error -interaction=nonstopmode -file-line-error -no-shell-escape note.tex`，并核对生成的页数、正文与链接。Git 读取根 `.gitignore`，以排除编译中间文件并保留发布用 PDF。
 
-`note/note.tex` 含有 pdfLaTeX 执行的宏和排版指令。FILEMAP 登记它为 program。首次接入的证明义务尚未闭合，现缺少与该源码及 pdfLaTeX 生产调用绑定的 Verus 证明根。
+`note/note.tex` 是短文维护者交给 pdfLaTeX 的科学文档输入，FILEMAP 将其登记为 documentation/data。文档内的 `\pos`、`\tr`、`\ket`、`\bra`、`\id` 只展开运算符、定界符和单位符号，`\newtheorem*{proposition}{Proposition}` 声明未使用的排版环境。数学命题、推导与引用由作者写入正文；页布局、数学排版及 PDF 链接由 pdfLaTeX 和所选宏包生成。该源码没有宿主准入、业务判断或状态维护逻辑。读者核对短文的科学论证，并查阅 README 链接的固定 Lean 源码所验证的三粒子反例和填充恒等式。排版沿上述真实 pdfLaTeX 调用验收。
